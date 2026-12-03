@@ -1,99 +1,151 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Tejas Rastogi — Developer V" />
+<img src="assets/banner.png" width="100%" alt="Tejas Rastogi — Developer VI // Leonida Edition" />
 
-[![Mission briefing](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&duration=3000&pause=900&color=8CCF60&center=true&vCenter=true&width=600&lines=MISSION%3A+BUILD+THE+FUTURE;AI+%26+SOFTWARE+DEVELOPMENT;QUANTITATIVE+RESEARCH;CODE.+BUILD.+CONQUER.)](https://github.com/Tejasrastogi)
+<br />
 
-![Player encounters](https://komarev.com/ghpvc/?username=Tejasrastogi&label=PLAYER%20ENCOUNTERS&color=497c36&style=for-the-badge)
+[![Mission briefing](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=22&duration=3000&pause=900&color=00F5D4&center=true&vCenter=true&width=650&lines=WELCOME+TO+LEONIDA+%2F%2F+VICE+CITY;MISSION%3A+BUILD+THE+FUTURE;AI+%26+SOFTWARE+DEVELOPMENT;QUANTITATIVE+RESEARCH+%26+ALPHA;CODE.+BUILD.+CONQUER.)](https://github.com/Tejasrastogi)
+
+![Player encounters](https://komarev.com/ghpvc/?username=Tejasrastogi&label=PLAYER%20ENCOUNTERS&color=FF2E93&style=for-the-badge)
+![Edition](https://img.shields.io/badge/EDITION-DEVELOPER%20VI-0D081A?style=for-the-badge&labelColor=FF8E53&color=0D081A)
+![Status](https://img.shields.io/badge/STATUS-ONLINE%20IN%20VICE%20CITY-00F5D4?style=for-the-badge&labelColor=0D081A)
 
 </div>
 
-## 🎮 01 // PLAYER PROFILE
+<img src="assets/vice-divider.svg" width="100%" alt="" />
 
-```text
-PLAYER       : Tejas Rastogi
-CLASS        : Student Developer
-SPECIALITY   : AI / Software / Quantitative Research
-OBJECTIVE    : Build intelligent solutions
-STATUS       : Learning • Building • Exploring
-```
+## 🌴 01 // LEONIDA DOSSIER
 
-I am a student developer interested in artificial intelligence, software engineering, data science and quantitative research. I enjoy turning ideas into practical software and exploring new technologies.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## ⚡ 02 // WEAPONS & ABILITIES
+### ⚡ TRACK A // AI & SOFTWARE
+- **Role:** Student Developer & Builder
+- **Focus:** Intelligent Systems, Automation & Full-Stack Engineering
+- **Stack:** Python, Java, JavaScript, HTML/CSS, SQLite
+- **Objective:** Turn ambitious ideas into fast, practical software
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 TRACK B // QUANT RESEARCH
+- **Role:** Quantitative & Data Explorer
+- **Focus:** Alpha Signal Research, Backtesting & Data Science
+- **Tools:** Statistical Modeling, Pipelines & Research Automation
+- **Status:** Learning • Building • Exploring
+
+</td>
+</tr>
+</table>
+
+> I am a student developer interested in artificial intelligence, software engineering, data science, and quantitative research. I enjoy turning ideas into practical software and exploring new technologies.
+
+<img src="assets/vice-divider.svg" width="100%" alt="" />
+
+## 🔫 02 // LOADOUT & PERKS
 
 <div align="center">
 
-**Programming arsenal**
+**PROGRAMMING ARSENAL**
 
 <img src="https://skillicons.dev/icons?i=python,java,html,css,js&theme=dark" alt="Programming languages" />
 
-**Development equipment**
+<br /><br />
+
+**DEVELOPMENT EQUIPMENT**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,sqlite&theme=dark" alt="Development tools" />
 
-**Research interests**
+<br /><br />
 
-![AI](https://img.shields.io/badge/AI-182318?style=for-the-badge) ![Data Science](https://img.shields.io/badge/Data_Science-182318?style=for-the-badge) ![Quant Research](https://img.shields.io/badge/Quant_Research-182318?style=for-the-badge)
+**RESEARCH SPECIALISATIONS**
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-0D081A?style=for-the-badge&logo=openai&logoColor=FF2E93&labelColor=FF2E93)
+![Data Science](https://img.shields.io/badge/Data_Science-0D081A?style=for-the-badge&logo=pandas&logoColor=FF8E53&labelColor=FF8E53)
+![Quant Research](https://img.shields.io/badge/Quant_Research-0D081A?style=for-the-badge&logo=tradingview&logoColor=00F5D4&labelColor=00F5D4)
 
 </div>
 
-## 🎯 03 // MISSION SELECT
+<img src="assets/vice-divider.svg" width="100%" alt="" />
 
-<!-- Replace the repository-list links with direct repository URLs once confirmed. These are project interests, not claims of completed or published repositories. -->
+## 🎯 03 // HEIST & MISSION BOARD
 
-| Mission | Objective | Intel |
-|---|---|---|
-| Alpha Research Lab | Quantitative signal research and automation | [Repositories](https://github.com/Tejasrastogi?tab=repositories&q=alpha) |
-| AI Assistant | Explore intelligent personal assistants | [Repositories](https://github.com/Tejasrastogi?tab=repositories&q=ai) |
-| Art & Culture Analytics | Explore cultural tourism through data | [Repositories](https://github.com/Tejasrastogi?tab=repositories&q=tourism) |
-| Developer Portfolio | Showcase development projects | [Repositories](https://github.com/Tejasrastogi?tab=repositories&q=portfolio) |
+<!-- Replace the repository-list links with direct repository URLs once confirmed. -->
 
-[View all repositories](https://github.com/Tejasrastogi?tab=repositories)
-
-## 📊 04 // PLAYER STATISTICS
+| Mission | Codename | Objective | Intel |
+|---|---|---|---|
+| **01** | `ALPHA RESEARCH LAB` | Quantitative signal research and alpha automation | [View Repos](https://github.com/Tejasrastogi?tab=repositories&q=alpha) |
+| **02** | `AI ASSISTANT` | Intelligent personal assistant and workflow automation | [View Repos](https://github.com/Tejasrastogi?tab=repositories&q=ai) |
+| **03** | `ART & CULTURE ANALYTICS` | Data-driven exploration of cultural tourism | [View Repos](https://github.com/Tejasrastogi?tab=repositories&q=tourism) |
+| **04** | `DEVELOPER PORTFOLIO` | Personal developer portfolio and project showcase | [View Repos](https://github.com/Tejasrastogi?tab=repositories&q=portfolio) |
 
 <div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Tejasrastogi&show_icons=true&theme=dark&bg_color=101410&title_color=a6df77&icon_color=e8ce75&text_color=dddddd&hide_border=true" alt="GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejasrastogi&layout=compact&theme=dark&bg_color=101410&title_color=a6df77&text_color=dddddd&hide_border=true" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Tejasrastogi&theme=dark&hide_border=true&background=101410&ring=A6DF77&fire=E8CE75&currStreakLabel=A6DF77" alt="Contribution streak" />
+[![All Missions](https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-0D081A?style=for-the-badge&logo=github&logoColor=00F5D4&labelColor=FF2E93)](https://github.com/Tejasrastogi?tab=repositories)
+
 </div>
 
-## 🐍 05 // STREET RUNNER
+<img src="assets/vice-divider.svg" width="100%" alt="" />
+
+## 📊 04 // VICE CITY TELEMETRY
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Tejasrastogi&show_icons=true&bg_color=0D081A&title_color=FF2E93&icon_color=00F5D4&text_color=F8F8F2&border_color=FF2E93&hide_border=false" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejasrastogi&layout=compact&bg_color=0D081A&title_color=FF2E93&text_color=F8F8F2&border_color=00F5D4&hide_border=false" alt="Top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=Tejasrastogi&hide_border=false&background=0D081A&border=FF8E53&stroke=FF2E93&ring=FF2E93&fire=FF8E53&currStreakNum=00F5D4&sideNums=F8F8F2&currStreakLabel=00F5D4&sideLabels=FF8E53&dates=C4B5FD" alt="Contribution streak" />
+
+</div>
+
+<img src="assets/vice-divider.svg" width="100%" alt="" />
+
+## 🐍 05 // OCEAN DRIVE RUNNER
 
 <!-- Appears after the snake workflow first succeeds. -->
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejasrastogi/Tejasrastogi/output/github-contribution-grid-snake-dark.svg" />
   <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/Tejasrastogi/Tejasrastogi/output/github-contribution-grid-snake.svg" />
 </picture>
-
-## 🌆 06 // LOS SANTOS CITY MAP
-
-<!-- Appears after the 3D workflow first succeeds. -->
-<img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution city" />
-
-## 🏆 07 // ACHIEVEMENTS UNLOCKED
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Tejasrastogi&theme=matrix&no-frame=true&no-bg=true&column=4&margin-w=8&margin-h=8" alt="GitHub trophies" />
 </div>
 
-## 📡 08 // CONTACT NETWORK
+<img src="assets/vice-divider.svg" width="100%" alt="" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-101410?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tejasrastogi)
+## 🌆 06 // LEONIDA 3D SKYLINE
 
-<!-- Uncomment and replace placeholders with your real profile URLs:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/YOUR-HANDLE/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/YOUR-HANDLE/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-497c36?style=for-the-badge)](https://YOUR-PORTFOLIO.example)
--->
+<!-- Appears after the 3D workflow first succeeds. -->
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
+
+<img src="assets/vice-divider.svg" width="100%" alt="" />
+
+## 🏆 07 // TROPHY CASE
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Tejasrastogi&theme=synthwave&no-frame=true&no-bg=true&column=4&margin-w=8&margin-h=8" alt="GitHub trophies" />
+</div>
+
+<img src="assets/vice-divider.svg" width="100%" alt="" />
+
+## 📡 08 // VICE NETWORK
 
 <div align="center">
 
-### MISSION PASSED
-### + RESPECT
+[![GitHub](https://img.shields.io/badge/GitHub-0D081A?style=for-the-badge&logo=github&logoColor=00F5D4)](https://github.com/Tejasrastogi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejas-rastogi-21528a422)
+[![Instagram](https://img.shields.io/badge/Instagram-FF2E93?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tejasrast0gi)
+<!-- Uncomment and replace with your live Portfolio URL when ready:
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF8E53?style=for-the-badge&logo=vercel&logoColor=0D081A)](https://YOUR-PORTFOLIO.example)
+-->
 
-*The next mission is always waiting.*
+<br />
+
+### 🌴 WELCOME TO LEONIDA // MISSION PASSED
+### `+ RESPECT`
+
+*The next mission is always waiting in Vice City.*
 
 </div>

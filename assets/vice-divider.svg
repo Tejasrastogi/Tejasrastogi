@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24">
+  <defs>
+    <linearGradient id="viceGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D081A" stop-opacity="0" />
+      <stop offset="15%" stop-color="#FF2E93" />
+      <stop offset="50%" stop-color="#FF8E53" />
+      <stop offset="85%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#0D081A" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="10" width="1000" height="4" fill="url(#glowGrad)" />
+  <rect x="0" y="11" width="1000" height="2" fill="url(#viceGrad)" />
+  <polygon points="500,3 507,12 500,21 493,12" fill="#0D081A" stroke="#00F5D4" stroke-width="1.5" />
+  <circle cx="500" cy="12" r="2.5" fill="#FF2E93" />
+</svg>

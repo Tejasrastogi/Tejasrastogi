@@ -1,4 +1,4 @@
-name: Los Santos - 3D Contribution City
+name: Leonida - 3D Contribution Skyline
 on:
   schedule:
     - cron: '45 0 * * *'
