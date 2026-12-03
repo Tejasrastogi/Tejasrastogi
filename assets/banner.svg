@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<title>Tejas Rastogi — Developer V</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#263a25"/><stop offset="1" stop-color="#080c09"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" opacity=".06"/></pattern></defs>
+<rect width="1000" height="300" rx="12" fill="url(#bg)"/><rect width="1000" height="300" fill="url(#grid)"/>
+<path d="M0 240V180H65V150H115V210H160V120H220V190H270V160H330V240H390V185H450V225H510V145H570V200H630V110H680V180H740V155H800V210H860V140H920V190H1000V300H0Z" fill="#101910" stroke="#354b32"/>
+<text x="30" y="35" fill="#a6df77" font-family="monospace" font-size="15" letter-spacing="3">LOS SANTOS // DEVELOPER EDITION</text>
+<text x="500" y="125" text-anchor="middle" fill="#f5f5ed" stroke="#101410" stroke-width="2" paint-order="stroke" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="76">TEJAS RASTOGI</text>
+<text x="500" y="179" text-anchor="middle" fill="#a6df77" font-family="Arial,sans-serif" font-weight="900" font-size="40" letter-spacing="7">DEVELOPER V</text>
+<text x="500" y="210" text-anchor="middle" fill="#e8ce75" font-family="monospace" font-size="18">CODE. BUILD. CONQUER.</text>
+<path d="M30 251H970" stroke="#496744"/><circle cx="38" cy="274" r="6" fill="#a6df77"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="53" y="279" fill="#a6df77" font-family="monospace" font-size="14">PLAYER ONLINE</text>
+<text x="970" y="279" text-anchor="end" fill="#e8ce75" font-family="monospace" font-size="15">MISSION: BUILD THE FUTURE</text>
+<rect x="0" y="0" width="1000" height="2" fill="#a6df77" opacity=".25"><animate attributeName="y" from="0" to="298" dur="6s" repeatCount="indefinite"/></rect>
+</svg>
