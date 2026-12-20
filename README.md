@@ -22,9 +22,9 @@
 
 ### ⚡ SOFTWARE & FUNDAMENTALS
 - **Role:** Student Developer
-- **Focus:** Python scripting, C exercises, CLI tools & computer fundamentals
+- **Focus:** Python tooling, Pygame 2D games, C exercises & CLI workflows
 - **Languages:** Python, C, HTML
-- **Coursework:** Terminal, OS basics, data representation, `ffmpeg` & `qrencode`
+- **Projects:** Quant research harness, side-scrolling platformer & coursework
 
 </td>
 <td width="50%" valign="top">
@@ -74,12 +74,14 @@
 
 | # | Repository | What's Inside | Stack |
 |---|---|---|---|
-| **01** | [`Digital-Detective-8471`](https://github.com/Tejasrastogi/Digital-Detective-8471) | Mission-based exploration of computer basics, Terminal, OS, programs, data representation, Git/GitHub & networking | Python |
-| **02** | [`exercism-c`](https://github.com/Tejasrastogi/exercism-c) | Fork of `nst-org/exercism-c` for C programming exercises and pull requests | C |
-| **03** | [`Worksheet_13A`](https://github.com/Tejasrastogi/Worksheet_13A) | Quick-reference CLI usage guide for `ffmpeg` and `qrencode` with sample outputs | Markdown / CLI |
-| **04** | [`worksheet_12A`](https://github.com/Tejasrastogi/worksheet_12A) | Python log-file exercise with sample `.log` files | Python |
-| **05** | [`Workbook_12B`](https://github.com/Tejasrastogi/Workbook_12B) | Python scripting coursework exercise | Python |
-| **06** | [`Tutorial_of_git_and_github`](https://github.com/Tejasrastogi/Tutorial_of_git_and_github) | Git and GitHub basics practice repository | Git |
+| **01** | [`alpha-research-lab`](https://github.com/Tejasrastogi/alpha-research-lab) | Sanitized research harness for generating, preflight-checking, deduplicating & evaluating WorldQuant BRAIN alpha hypotheses (auto-submit disabled) | Python |
+| **02** | [`mario-platformer`](https://github.com/Tejasrastogi/mario-platformer) | Mario-inspired 2D side-scrolling platformer with parallax sky, lucky `?` blocks, patrolling/enraged snails & sound effects | Python / Pygame |
+| **03** | [`Digital-Detective-8471`](https://github.com/Tejasrastogi/Digital-Detective-8471) | Mission-based exploration of computer basics, Terminal, OS, programs, data representation, Git/GitHub & networking | Python |
+| **04** | [`exercism-c`](https://github.com/Tejasrastogi/exercism-c) | Fork of `nst-org/exercism-c` for C programming exercises and pull requests | C |
+| **05** | [`Worksheet_13A`](https://github.com/Tejasrastogi/Worksheet_13A) | Quick-reference CLI usage guide for `ffmpeg` and `qrencode` with sample outputs | Markdown / CLI |
+| **06** | [`worksheet_12A`](https://github.com/Tejasrastogi/worksheet_12A) | Python log-file exercise with sample `.log` files | Python |
+| **07** | [`Workbook_12B`](https://github.com/Tejasrastogi/Workbook_12B) | Python scripting coursework exercise | Python |
+| **08** | [`Tutorial_of_git_and_github`](https://github.com/Tejasrastogi/Tutorial_of_git_and_github) | Git and GitHub basics practice repository | Git |
 
 <div align="center">
 
