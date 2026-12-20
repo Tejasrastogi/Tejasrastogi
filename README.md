@@ -1,94 +1,108 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Tejas Rastogi — Developer VI // Leonida Edition" />
+<img src="assets/banner.png" width="100%" alt="Tejas Rastogi" />
 
 <br />
 
-[![Mission briefing](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=22&duration=3000&pause=900&color=00F5D4&center=true&vCenter=true&width=650&lines=WELCOME+TO+LEONIDA+%2F%2F+VICE+CITY;MISSION%3A+BUILD+THE+FUTURE;AI+%26+SOFTWARE+DEVELOPMENT;QUANTITATIVE+RESEARCH+%26+ALPHA;CODE.+BUILD.+CONQUER.)](https://github.com/Tejasrastogi)
+[![Typing intro](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=22&duration=3000&pause=900&color=00F5D4&center=true&vCenter=true&width=650&lines=STUDENT+DEVELOPER+%2F%2F+BUILDER;PYTHON+%E2%80%A2+C+%E2%80%A2+GIT+%26+LINUX;OPEN+SOURCE+%26+COURSEWORK;LEARNING+%E2%80%A2+BUILDING+%E2%80%A2+CONTRIBUTING)](https://github.com/Tejasrastogi)
 
-![Player encounters](https://komarev.com/ghpvc/?username=Tejasrastogi&label=PLAYER%20ENCOUNTERS&color=FF2E93&style=for-the-badge)
-![Edition](https://img.shields.io/badge/EDITION-DEVELOPER%20VI-0D081A?style=for-the-badge&labelColor=FF8E53&color=0D081A)
-![Status](https://img.shields.io/badge/STATUS-ONLINE%20IN%20VICE%20CITY-00F5D4?style=for-the-badge&labelColor=0D081A)
+![Profile views](https://komarev.com/ghpvc/?username=Tejasrastogi&label=PROFILE%20VIEWS&color=FF2E93&style=for-the-badge)
+![Focus](https://img.shields.io/badge/FOCUS-PYTHON%20%E2%80%A2%20C%20%E2%80%A2%20GIT-0D081A?style=for-the-badge&labelColor=FF8E53&color=0D081A)
+![Status](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00F5D4?style=for-the-badge&labelColor=0D081A)
 
 </div>
 
 <img src="assets/vice-divider.svg" width="100%" alt="" />
 
-## 🌴 01 // LEONIDA DOSSIER
+## 🌴 01 // ABOUT
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ TRACK A // AI & SOFTWARE
-- **Role:** Student Developer & Builder
-- **Focus:** Intelligent Systems, Automation & Full-Stack Engineering
-- **Stack:** Python, Java, JavaScript, HTML/CSS, SQLite
-- **Objective:** Turn ambitious ideas into fast, practical software
+### ⚡ SOFTWARE & FUNDAMENTALS
+- **Role:** Student Developer
+- **Focus:** Python scripting, C exercises, CLI tools & computer fundamentals
+- **Languages:** Python, C, HTML
+- **Coursework:** Terminal, OS basics, data representation, `ffmpeg` & `qrencode`
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 TRACK B // QUANT RESEARCH
-- **Role:** Quantitative & Data Explorer
-- **Focus:** Alpha Signal Research, Backtesting & Data Science
-- **Tools:** Statistical Modeling, Pipelines & Research Automation
-- **Status:** Learning • Building • Exploring
+### 🤝 OPEN SOURCE & GIT
+- **Workflow:** Git, GitHub, forks, branches & pull requests
+- **Active Work:** Exercism C exercises, unit tests & documentation fixes
+- **Contributions:** 13 public PRs across coursework & open-source repos
+- **Status:** Learning • Contributing • Improving
 
 </td>
 </tr>
 </table>
 
-> I am a student developer interested in artificial intelligence, software engineering, data science, and quantitative research. I enjoy turning ideas into practical software and exploring new technologies.
+> I'm a student developer exploring computer fundamentals, Python, C, and command-line tooling while practicing collaborative workflows through coursework and open-source pull requests.
 
 <img src="assets/vice-divider.svg" width="100%" alt="" />
 
-## 🔫 02 // LOADOUT & PERKS
+## 🛠️ 02 // TOOLS & LANGUAGES
 
 <div align="center">
 
-**PROGRAMMING ARSENAL**
+**LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js&theme=dark" alt="Programming languages" />
-
-<br /><br />
-
-**DEVELOPMENT EQUIPMENT**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,sqlite&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=python,c,html&theme=dark" alt="Languages: Python, C, HTML" />
 
 <br /><br />
 
-**RESEARCH SPECIALISATIONS**
+**TOOLS & ENVIRONMENT**
 
-![AI](https://img.shields.io/badge/Artificial_Intelligence-0D081A?style=for-the-badge&logo=openai&logoColor=FF2E93&labelColor=FF2E93)
-![Data Science](https://img.shields.io/badge/Data_Science-0D081A?style=for-the-badge&logo=pandas&logoColor=FF8E53&labelColor=FF8E53)
-![Quant Research](https://img.shields.io/badge/Quant_Research-0D081A?style=for-the-badge&logo=tradingview&logoColor=00F5D4&labelColor=00F5D4)
+<img src="https://skillicons.dev/icons?i=git,github,bash,linux,vscode&theme=dark" alt="Tools: Git, GitHub, Bash, Linux, VS Code" />
+
+<br /><br />
+
+**CLI & WORKFLOW**
+
+![Python](https://img.shields.io/badge/Python-0D081A?style=for-the-badge&logo=python&logoColor=0D081A&labelColor=FF2E93)
+![C](https://img.shields.io/badge/C-0D081A?style=for-the-badge&logo=c&logoColor=0D081A&labelColor=FF8E53)
+![Git](https://img.shields.io/badge/Git_&_GitHub-0D081A?style=for-the-badge&logo=git&logoColor=0D081A&labelColor=00F5D4)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-0D081A?style=for-the-badge&logo=ffmpeg&logoColor=0D081A&labelColor=FF2E93)
 
 </div>
 
 <img src="assets/vice-divider.svg" width="100%" alt="" />
 
-## 🎯 03 // HEIST & MISSION BOARD
+## 🎯 03 // REPOSITORIES
 
-<!-- Replace the repository-list links with direct repository URLs once confirmed. -->
-
-| Mission | Codename | Objective | Intel |
+| # | Repository | What's Inside | Stack |
 |---|---|---|---|
-| **01** | `ALPHA RESEARCH LAB` | Quantitative signal research and alpha automation | [View Repos](https://github.com/Tejasrastogi?tab=repositories&q=alpha) |
-| **02** | `AI ASSISTANT` | Intelligent personal assistant and workflow automation | [View Repos](https://github.com/Tejasrastogi?tab=repositories&q=ai) |
-| **03** | `ART & CULTURE ANALYTICS` | Data-driven exploration of cultural tourism | [View Repos](https://github.com/Tejasrastogi?tab=repositories&q=tourism) |
-| **04** | `DEVELOPER PORTFOLIO` | Personal developer portfolio and project showcase | [View Repos](https://github.com/Tejasrastogi?tab=repositories&q=portfolio) |
+| **01** | [`Digital-Detective-8471`](https://github.com/Tejasrastogi/Digital-Detective-8471) | Mission-based exploration of computer basics, Terminal, OS, programs, data representation, Git/GitHub & networking | Python |
+| **02** | [`exercism-c`](https://github.com/Tejasrastogi/exercism-c) | Fork of `nst-org/exercism-c` for C programming exercises and pull requests | C |
+| **03** | [`Worksheet_13A`](https://github.com/Tejasrastogi/Worksheet_13A) | Quick-reference CLI usage guide for `ffmpeg` and `qrencode` with sample outputs | Markdown / CLI |
+| **04** | [`worksheet_12A`](https://github.com/Tejasrastogi/worksheet_12A) | Python log-file exercise with sample `.log` files | Python |
+| **05** | [`Workbook_12B`](https://github.com/Tejasrastogi/Workbook_12B) | Python scripting coursework exercise | Python |
+| **06** | [`Tutorial_of_git_and_github`](https://github.com/Tejasrastogi/Tutorial_of_git_and_github) | Git and GitHub basics practice repository | Git |
 
 <div align="center">
 
-[![All Missions](https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-0D081A?style=for-the-badge&logo=github&logoColor=00F5D4&labelColor=FF2E93)](https://github.com/Tejasrastogi?tab=repositories)
+[![All Repositories](https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-0D081A?style=for-the-badge&logo=github&logoColor=0D081A&labelColor=FF2E93)](https://github.com/Tejasrastogi?tab=repositories)
 
 </div>
 
 <img src="assets/vice-divider.svg" width="100%" alt="" />
 
-## 📊 04 // VICE CITY TELEMETRY
+## 🔀 04 // PULL REQUEST HIGHLIGHTS
+
+| Repository | Activity | Focus |
+|---|---|---|
+| [`nst-org/exercism-c`](https://github.com/nst-org/exercism-c/pulls?q=author%3ATejasrastogi) | 5 open PRs | C exercise tests, parameter consistency & documentation fixes |
+| [`NST-DEVFORGE/workbook`](https://github.com/NST-DEVFORGE/workbook/pulls?q=author%3ATejasrastogi) | 3 PRs (closed) | DevForge open-source onboarding (Milestone 1) |
+| [`Tejasrastogi/Digital-Detective-8471`](https://github.com/Tejasrastogi/Digital-Detective-8471/pull/1) | 1 PR (closed) | Added "My Learning" section covering missions 1–5 |
+| [`tdpatelgit/OpenAI-WebMCP`](https://github.com/tdpatelgit/OpenAI-WebMCP/pulls?q=author%3ATejasrastogi) | 2 PRs (closed) | HTML contribution practice |
+| [`ssagar1999/our-dev-wall`](https://github.com/ssagar1999/our-dev-wall/pull/12) | 1 PR (closed) | Git contribution practice |
+| [`tdpatelgit/SIH-2026-GourpIdentityUnkown`](https://github.com/tdpatelgit/SIH-2026-GourpIdentityUnkown/pull/1) | 1 PR (closed) | Color styling update |
+
+<img src="assets/vice-divider.svg" width="100%" alt="" />
+
+## 📊 05 // GITHUB STATS
 
 <div align="center">
 
@@ -103,9 +117,8 @@
 
 <img src="assets/vice-divider.svg" width="100%" alt="" />
 
-## 🐍 05 // OCEAN DRIVE RUNNER
+## 🐍 06 // CONTRIBUTION SNAKE
 
-<!-- Appears after the snake workflow first succeeds. -->
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejasrastogi/Tejasrastogi/output/github-contribution-grid-snake-dark.svg" />
@@ -115,37 +128,22 @@
 
 <img src="assets/vice-divider.svg" width="100%" alt="" />
 
-## 🌆 06 // LEONIDA 3D SKYLINE
+## 🌆 07 // 3D CONTRIBUTION SKYLINE
 
-<!-- Appears after the 3D workflow first succeeds. -->
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
 
 <img src="assets/vice-divider.svg" width="100%" alt="" />
 
-## 🏆 07 // TROPHY CASE
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Tejasrastogi&theme=synthwave&no-frame=true&no-bg=true&column=4&margin-w=8&margin-h=8" alt="GitHub trophies" />
-</div>
-
-<img src="assets/vice-divider.svg" width="100%" alt="" />
-
-## 📡 08 // VICE NETWORK
+## 📡 08 // CONNECT
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-0D081A?style=for-the-badge&logo=github&logoColor=00F5D4)](https://github.com/Tejasrastogi)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejas-rastogi-21528a422)
 [![Instagram](https://img.shields.io/badge/Instagram-FF2E93?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tejasrast0gi)
-<!-- Uncomment and replace with your live Portfolio URL when ready:
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF8E53?style=for-the-badge&logo=vercel&logoColor=0D081A)](https://YOUR-PORTFOLIO.example)
--->
 
 <br />
 
-### 🌴 WELCOME TO LEONIDA // MISSION PASSED
-### `+ RESPECT`
-
-*The next mission is always waiting in Vice City.*
+*Learning, building, and contributing one commit at a time.*
 
 </div>
